@@ -1,3 +1,4 @@
+export * from './ErrorResponseDetailsFieldErrorsInnerOrganizationModel';
 export * from './ErrorResponseDetailsOrganizationModel';
 export * from './ErrorResponseOrganizationModel';
 export * from './OrganizationListOrganizationModel';
